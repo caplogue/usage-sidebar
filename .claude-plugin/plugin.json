@@ -1,0 +1,10 @@
+{
+  "name": "usage-sidebar",
+  "version": "0.1.0",
+  "description": "使用量（週の%・API の額・週次制限対応モード）を画面の横の細いパネルに出す",
+  "author": { "name": "Kyotani Inc" },
+  "homepage": "https://github.com/caplogue/usage-sidebar",
+  "repository": "https://github.com/caplogue/usage-sidebar",
+  "license": "MIT",
+  "types": "./types/index.d.ts"
+}

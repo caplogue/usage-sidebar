@@ -1,0 +1,14 @@
+{
+  "name": "caplogue-usage-sidebar",
+  "description": "Claude Code の使用量を横の細いパネルに出す mod（usage-sidebar）",
+  "owner": {
+    "name": "Kyotani Inc"
+  },
+  "plugins": [
+    {
+      "name": "usage-sidebar",
+      "source": "./",
+      "description": "使用量（週の%・API の額・週次制限対応モード）を画面の横の細いパネルに出す"
+    }
+  ]
+}
